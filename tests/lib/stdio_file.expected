@@ -1,0 +1,54 @@
+r new: cannot open
+r existing: read 49, write -1 error 1, {12345}
+w new: read -1 error 1, write 1, {AB}
+w existing: read -1 error 1, write 1, {AB}
+a new: read -1 error 1, write 1, {AB}
+a existing: read -1 error 1, write 1, {12345AB}
+r+ new: cannot open
+r+ existing: read 49, write 1, then "B345" {AB345}
+w+ new: read -1, write 1, then "B" {AB}
+w+ existing: read -1, write 1, then "B" {AB}
+a+ new: read -1, write 1, then "B" {AB}
+a+ existing: read 49, write 1, then "2345AB" {12345AB}
+rb new: cannot open
+rb existing: read 49, write -1 error 1, {12345}
+wb new: read -1 error 1, write 1, {AB}
+wb existing: read -1 error 1, write 1, {AB}
+ab new: read -1 error 1, write 1, {AB}
+ab existing: read -1 error 1, write 1, {12345AB}
+r+b new: cannot open
+r+b existing: read 49, write 1, then "B345" {AB345}
+rb+ new: cannot open
+rb+ existing: read 49, write 1, then "B345" {AB345}
+w+b new: read -1, write 1, then "B" {AB}
+w+b existing: read -1, write 1, then "B" {AB}
+wb+ new: read -1, write 1, then "B" {AB}
+wb+ existing: read -1, write 1, then "B" {AB}
+a+b new: read -1, write 1, then "B" {AB}
+a+b existing: read 49, write 1, then "2345AB" {12345AB}
+ab+ new: read -1, write 1, then "B" {AB}
+ab+ existing: read 49, write 1, then "2345AB" {12345AB}
+[line 1
+][line ][t][wo
+][
+][no newline at end]13
+wUwo
+3 end 1
+ll n
+3 12 1 1
+rec2   e d
+{Rec0 rec1 rec2+++++ rec4 rec5 rec6 rec7 rec8 rec9 end!}
+60
+{Rec0 rec1 rec2+++++ rec4 rec5 rec6 rec7 rec8 rec9 end!(1)(2)}
+{onetwothree}
+{abc\0\0\0x}
+buffers: 0 bad
+unbuffered
+in the buffer
+{in the buffer...}
+file1.tmp: absent
+{renamed}
+{first}
+{second}
+[from gets
+]42 words 10 last//x 1

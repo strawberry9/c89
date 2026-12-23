@@ -1,0 +1,27 @@
+t.T = 5
+x = 1
+sx.x = 2
+y1 = 11
+f(4) = 5
+g(1, 2) = 8
+proto(3, &sx) = 5
+shadow(3) = 110
+labels(8) = 16
+tags() = 76184
+casts() = 19512
+inner() = 45517919
+self() = 117
+statics() = 1
+statics() = 2
+statics() = 3
+statics() = 30
+forsc() = 6
+forsc() = 12
+extern_inner() = 2
+x = 2
+ft(1, &a, b, 4) = 9
+usefwd(&fw) = 21
+f(uf.f) = 23
+l1.next->o->k = 33
+o1.l.o->l.next == 0 = 1
+printf_ + main + f = 6

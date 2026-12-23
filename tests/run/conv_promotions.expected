@@ -1,0 +1,83 @@
++c: 4s
++sc: 4s
++uc: 4s
++s: 4s
++us: 4s
++i: 4s
++u: 4u
++l: 8s
++ul: 8u
+-uc: 4s
+~uc: 4s
+~us: 4s
+uc + uc: 4s
+us * uc == 1: 4s
+us + sc: 4s
+c << 1L: 4s
+us >> 1u: 4s
+l << 1: 8s
+1 << l * 0: 4s
+u << 1L: 4u
+i + u: 4u
+i + l: 8s
+u + l: 8s
+l + ul: 8u
+i + ul: 8u
+us + u: 4u
+uc ? uc : us: 4s
+i ? u : i: 4u
+i ? 1 : 1L: 8s
+i ? 1u : -1L: 8s
++bf.b3: 4s
++bf.s3: 4s
++bf.b31: 4s
++bf.b32: 4u
++bf.s32: 4s
+bf.b31 + bf.b32: 4u
+!ul: 4s
+ul == ul: 4s
+ul && l: 4s
+(i, ul): 8u
+(c = 3) + 0: 4s
+f + 1: 4f
+f * f: 4f
++f: 4f
+-f: 4f
+f + d: 8f
+d + ld: 16f
+i + f: 4f
+ul + f: 4f
+l + d: 8f
+ld * c: 16f
+i ? 1 : 1.0f: 4f
+i ? f : d: 8f
+i ? c : ld: 16f
+1 1 1
+1 1 2
+sc < uc = 1
+uc - 256 < 0 = 1
+us + 1 > us = 1
+-us < 0 = 1
+~uc = -256
+~uc < 0 = 1
+i < u = 0
+s < us = 1
+l < u = 1
+l < (long)ul = 1
+l < ul = 0
+sc == (unsigned char)255 = 0
+uc << 24 >> 28 == uc >> 4 || 1 = 1
+(unsigned char)~uc = 0
+(uc << 4) + 0 = 4080
+bf.b3 - 8 < 0 = 1
+bf.b31 - 2 < 0 = 1
+bf.b32 - 2 < 0 = 0
+bf.s3 = -1
+-1 < (unsigned char)1 = 1
+-1 < (unsigned short)1 = 1
+-1 < 1u = 0
+-1L < 1u = 1
+-1L < 1ul = 0
+(i ? -1 : 0u) > 0 = 1
+(i ? -1 : 0u) == 4294967295u = 1
+(signed char)-1 == (unsigned char)255 = 0

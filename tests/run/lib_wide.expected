@@ -1,0 +1,32 @@
+sizeof ws / sizeof *ws = 14
+wlen(ws) = 11
+ws[5] = 9
+ws[6] = 34
+ws[12] = 120
+fixed[3] = 100
+padded[1] = 121
+padded[5] = 0
+*wp = 105
+wlen(wp) = 5
+st[1].a[1] = 100
+st[1].n = 2
+wlen(tab[0]) + wlen(tab[1]) = 3
+sizeof loc = 16
+c = 122
+L"abc"[1] = 98
+L'\x7fffffff' = 2147483647
+-L'\1' = -1
+L'a' == 'a' = 1
+sizeof L'a' == sizeof(wchar_t) = 1
+mbstowcs(buf, "hello", 10) = 5
+wlen(buf) = 5
+buf[1] = 101
+wcstombs(mb, L"back", sizeof mb) = 4
+back
+mbtowc(&c, "q", 1) = 1
+c = 113
+wctomb(mb, L'w') = 1
+mb[0] = 119
+mblen("a", 1) = 1
+mblen("", 1) = 0
+mpd

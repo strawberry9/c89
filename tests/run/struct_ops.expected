@@ -1,0 +1,43 @@
+b1.c = 120
+...xyz...
+sevensv guard!!
+b3[2].c[1] = 98
+m2.a = 1
+m2.d * 2 = 5
+four
+m2.s = 5
+(m1 = m2).a = 1
+ma[0].s + ma[1].a = 6
+m1.a = 1
+ma[1].a = 50
+m1.a = 50
+cnt = 2
+m1.s = 8
+cnt = 4
+(pm->a, pm)->a = 50
+(&*pm)->a = 50
+s = 4950
+b.m.s = 5
+memcmp(&gb1, &gb2, sizeof gb1.a) == 0 = 1
+u2.d = 1
+u1.p.lo = 1
+u1.p.hi = 2
+u1.c[0] = 1
+u2.i = 131073
+&u1.i == (void *)&u1.d = 1
+(void *)u1.c == (void *)&u1 = 1
+n2.pt[1].y = 4
+n2.u.c[0] = 68
+n1.self->self->self == &n2 = 1
+n2.pt[1].x = 77
+sizeof n1.pt = 16
+sizeof pn->u.c = 4
+sizeof(((struct in *)0)->pt[0]) = 8
+pc->a + vm.a = 12
+m2.a = 8
+y.a = 1
+z.n->n->n == &z = 1
+t.a = 8
+(i ? t : cm).a = 8
+w[0].a = 8
+k = 0

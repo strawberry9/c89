@@ -1,0 +1,120 @@
+isalpha('a') != 0 = 1
+isdigit('x') = 0
+toupper('q') = 81
+isspace('\t') != 0 = 1
+ispunct('!') != 0 = 1
+isxdigit('G') = 0
+iscntrl(0) != 0 = 1
+isupper('A') && islower('a') && isalnum('1') && isgraph('x') && isprint(' ') = 1
+sqrt(-1.0) != sqrt(-1.0) = 1
+errno == EDOM = 1
+exp(1e10) == HUGE_VAL = 1
+errno == ERANGE = 1
+floor(-1.5) = -2
+ceil(-1.5) = -1
+fabs(-2.5) = 2.5
+fmod(7.5, 2) = 1.5
+pow(2, 10) = 1024
+sin(0.5) = 0.479426
+cos(0.5) = 0.877583
+tan(0.5) = 0.546302
+asin(0.5) = 0.523599
+acos(0.5) = 1.0472
+atan(0.5) = 0.463648
+atan2(-1, -1) = -2.35619
+sinh(1) = 1.1752
+cosh(1) = 1.54308
+tanh(1) = 0.761594
+log(10) = 2.30259
+log10(1000) = 3
+exp(1) = 2.71828
+ldexp(0.75, 4) = 12
+frexp(12, &e) = 0.75
+e = 4
+modf(-3.25, &ip) = -0.25
+ip = -3
+.
+setlocale(LC_ALL, "C") != NULL = 1
+signal(SIGINT, onsig) != SIG_ERR = 1
+raise(SIGINT) = 0
+got == SIGINT = 1
+signal(SIGINT, SIG_IGN) == SIG_DFL || 1 = 1
+offsetof(struct tm, tm_sec) < sizeof(struct tm) = 1
+(ptrdiff_t)-1 = -1
+sizeof(size_t) = 8
+NULL == 0 = 1
+setjmp
+fp == 0 = 1
+ck = 0
+BUFSIZ >= 256 && EOF < 0 && FOPEN_MAX >= 8 && FILENAME_MAX > 0 && L_tmpnam > 0 && TMP_MAX >= 25 = 1
+   42|42   |00042|+42|ff|FF|010|c|%|  3.1|1.234500e+03|1E-10|abc|7|8|(nil)
+sscanf("12 abc 3.5 x7f", "%d %s %lf x%x%n", &e, buf, &ip, (unsigned *)&d.quot, &d.rem) = 4
+e = 12
+abc
+ip = 3.5
+d.quot = 127
+d.rem = 14
+strtol("0x1fz", &end, 0) = 31
+z
+strtoul("777", 0, 8) = 511
+strtod("1.5e3q", &end) = 1500
+q
+atoi("-12") = -12
+atol("99") = 99
+atof(".5") = 0.5
+d.quot = -3
+d.rem = -1
+ld.quot = -3
+ld.rem = 1
+abs(-4) = 4
+labs(-5L) = 5
+RAND_MAX >= 32767 = 1
+e >= 0 = 1
+heap
+p[3] = 0
+oqrst
+(char *)bsearch("r", s, 5, 1, cmp) - s = 2
+getenv("NO_SUCH_VARIABLE_X") == NULL = 1
+EXIT_SUCCESS = 0
+EXIT_FAILURE != 0 = 1
+MB_CUR_MAX >= 1 = 1
+strlen("four") = 4
+abcdefg
+strcmp("a", "b") < 0 = 1
+strncmp("abc", "abd", 2) = 0
+strchr(buf, 'd') - buf = 3
+strrchr("aXbXc", 'X') != 0 = 1
+strstr(buf, "cd") - buf = 2
+strspn("aabc", "a") = 2
+strcspn("aabc", "c") = 3
+world
+[a][b][c]
+aabcdfg
+memchr("abc", 'c', 3) != 0 = 1
+memcmp("a", "a", 2) = 0
+strerror(EDOM) != 0 = 1
+strcoll("a", "a") = 0
+n = 3
+t != (time_t)-1 = 1
+tm.tm_yday = 31
+tm.tm_wday = 2
+strftime(buf, sizeof buf, "%Y-%m-%d %H:%M:%S %a %B", &tm) = 32
+2000-02-01 12:00:00 Tue February
+difftime(t, t) = 0
+CLOCKS_PER_SEC = 1000000
+clock() != (clock_t)-1 = 1
+Tue Feb  1 12:00:00 2000
+line one
+fgetc(f) = 108
+getc(f) = 76
+ftell(f) = 10
+ftell(f) = 18
+fgetc(f) = -1
+feof(f) != 0 = 1
+ferror(f) = 0
+through a pointer
+fprintf 1
+raw
+UCHAR_MAX = 255
+DBL_MAX > 1e300 = 1
+atexit ran

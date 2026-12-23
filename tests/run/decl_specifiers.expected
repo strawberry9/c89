@@ -1,0 +1,29 @@
+char 1 s
+signed char 1 s
+char unsigned 1 u
+short 2 s
+short int 2 s
+signed short 2 s
+int signed short 2 s
+unsigned short int 2 u
+int unsigned short 2 u
+int 4 s
+signed 4 s
+signed int 4 s
+unsigned 4 u
+unsigned int 4 u
+long 8 s
+long int 8 s
+signed long 8 s
+long signed int 8 s
+int long unsigned 8 u
+unsigned long 8 u
+float 4 s
+double 8 s
+long double 16 s
+double long 16 s
+const int 4 s
+int const volatile 4 s
+1 2 -3 4 5 6 7 8 -9 250
+10 11 65535 10 12 13 14 15 16 17
+18 19 20 21 22 23 -24 25 28 -26 -27 14

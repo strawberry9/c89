@@ -1,0 +1,13 @@
+1 0 1 1 0 1 1 0 1 1 0 1 1 0 1 1 0 1 1 0 1 1 0 1 1 0 1 1 0 1 1 0 1 1 0 1 6
+1
+1
+abort: SIGABRT handler
+ok
+assert: failed
+1 1 1
+assert2: SIGABRT handler
+ok
+1 1 1
+default: failed
+returns: failed
+1

@@ -1,0 +1,26 @@
+self => self+1
+pinga pingb => pingapingb
+fa(1) => fa(1)
+F(1)(2)(3) => 1F(2)(3)
+CALL => 7
+ID(CALL) => ID(7)
+NIL(NIL(42)) => 42
+CAT(a,b) => 12
+XCAT(a,b) => 12
+XCAT(1,XCAT(2,3)) => 123
+TWICE(INC,5) => ((5+1)+1)
+NOARGS() => 42
+ID(ID)(3) => ID(3)
+ID(ID(ID(3))) => 3
+SWAP((1,2),[3]) => [3](1,2)
+a1 => a1a2a3
+foo => foo_replaced
+CAT(f,oo) => foo_replaced
+DEFER => 5
+ID(NOARGS)() => 42
+ADD(ADD(1,2),ADD(3,4)) => ((((1)+(2)))+(((3)+(4))))
+ID(self) self => self+1self+1
+5
+21 20
+3
+5

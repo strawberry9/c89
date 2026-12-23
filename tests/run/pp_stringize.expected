@@ -1,0 +1,19 @@
+a+b
+a + b
+a + b
+"quoted \n string"
+'"' '\'' '\\' "\\"
+"a" 'b' 
+
+VAL
+10
+(a,b)
+x y|z
+1.5e+3|.5..
+new line
+L"wide" L'c'
+@ `
+[spaced out]
+100% 4
++ + ++ +++ - -> ->* << <<= ... ##
+#define

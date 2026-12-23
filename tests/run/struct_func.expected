@@ -1,0 +1,36 @@
+s1.c = 99
+s6.a * 100 + s6.b * 10 + s6.c = 193
+p.x = 8
+p.y = 24
+fp(p, fp(q, q)).y = 864
+c.re = -5
+c.im = 10
+fc(c, c).im = -100
+m.n = 15
+m.d * 2 = 5
+v.x * 2 = 3
+v.z * 2 = 9
+b.a = 31
+b.b = 22
+b.c = 13
+fb(b, fb(b, b)).a = 75
+b.a = 44
+qqqqqqqqqqqq
+ft('z', 3).len = 3
+fl(fl(l)).l = 6
+fu(1).d = 1
+fu(0).i = 5
+o.c[0] = 0
+o.c[4] = 97
+many(1, b2, 2, q, 3.5, d, t, 4, 5, m, 6, v) = 972
+b.a = 15
+b.b = 35
+b.c = 35
+pp(&p)->x = 9
+p.y = 6
+mk(7, 8).y = 8
+(p = mk(1, 2)).x = 1
+fn.f(p, q).x = 6
+(*fn.g)(2, b2).b = 23
+(s1.c ? mk(1, 2) : p).y = 2
+(fp(p, q), mk(4, 5)).x = 4

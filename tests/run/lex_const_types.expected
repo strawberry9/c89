@@ -1,0 +1,47 @@
+0: 4 signed
+1: 4 signed
+1u: 4 unsigned
+1U: 4 unsigned
+1l: 8 signed
+1L: 8 signed
+1ul: 8 unsigned
+1LU: 8 unsigned
+1Lu: 8 unsigned
+1uL: 8 unsigned
+2147483647: 4 signed
+2147483648: 8 signed
+4294967295: 8 signed
+4294967296: 8 signed
+9223372036854775807: 8 signed
+9223372036854775808: 8 unsigned
+18446744073709551615: 8 unsigned
+0x7fffffff: 4 signed
+0x80000000: 4 unsigned
+0xFFFFFFFF: 4 unsigned
+0x100000000: 8 signed
+0x7fffffffffffffff: 8 signed
+0x8000000000000000: 8 unsigned
+0xffffffffffffffff: 8 unsigned
+017777777777: 4 signed
+020000000000: 4 unsigned
+037777777777: 4 unsigned
+040000000000: 8 signed
+01777777777777777777777: 8 unsigned
+4294967295u: 4 unsigned
+4294967296u: 8 unsigned
+0x80000000L: 8 signed
+0x8000000000000000L: 8 unsigned
+-2147483648: 8 signed
+'a': 4 signed
+'\0': 4 signed
+E0: 4 signed
+E1: 4 signed
+(enum e)0 + 0: 4 signed
+sizeof(int): 8 unsigned
+8 4 16
+8 4 16
+1
+0
+18446744073709551615 18446744073709551615
+511 2748 0
+0

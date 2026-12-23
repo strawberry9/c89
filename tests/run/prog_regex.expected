@@ -1,0 +1,20 @@
+abc                    xxabcxx            [xx]<abc>xx
+a.c                    xac abc            [xac ]<abc>
+a*b                    aaab               []<aaab>
+^a*$                   aaaa               []<aaaa>
+^a*$                   aaba               no match
+(ab)+c                 xababcab           [x]<ababc>ab
+[a-c]+                 xyzabcabd          [xyz]<abcab>d
+[^0-9 ]+               12 word 3          [12 ]<word> 3
+colou?r                a color            [a ]<color>
+cat|dog|bird           hotdog             [hot]<dog>
+(a|b)*abb              ababbabb!          []<ababbabb>!
+x*                     aaa                []<>aaa
+[0-9]+\.[0-9]*         pi 3.14159         [pi ]<3.14159>
+(a*)*b                 aaaaaaaaaac        no match
+^(.+)-(.+)$            left-mid-right     []<left-mid-right>
+a?a?a?aaa              aaa                []<aaa>
+[]x]+                  a]x]b              [a]<]x]>b
+(|a)b                  ab                 []<ab>
+$                      end                [end]<>
+\*+                    2**3               [2]<**>3

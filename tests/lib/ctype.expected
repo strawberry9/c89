@@ -1,0 +1,14 @@
+isalnum: 48-57 65-90 97-122
+isalpha: 65-90 97-122
+iscntrl: 0-31 127-127
+isdigit: 48-57
+isgraph: 33-126
+islower: 97-122
+isprint: 32-126
+ispunct: 33-47 58-64 91-96 123-126
+isspace: 9-13 32-32
+isupper: 65-90
+isxdigit: 48-57 65-70 97-102
+abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ
+argument evaluated once
+0 bad

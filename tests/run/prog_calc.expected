@@ -1,0 +1,23 @@
+1 + 2 * 3                7
+(1 + 2) * 3              9
+2 ^ 3 ^ 2                512
+-2 ^ 2                   4
+10 / 4 - 1               1.5
+x = 5                    x := 5
+y = x * x + 0.5          y := 25.5
+x * y                    127.5
+sqrt(y - 0.5)            5
+abs(-3) + floor(2.7)     5
+17 % 5                   2
+1 / 0                    error: division by zero
+(1 + 2                   error: expected )
+foo + 1                  error: undefined variable
+bar(1)                   error: unknown function
+1 2                      error: trailing input
+x = x + 1                x := 6
+x                        6
+* 3                      error: syntax error
+((((7))))                7
+1.5e3 + .5               1500.5
+x=6
+y=25.5

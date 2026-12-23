@@ -1,0 +1,41 @@
+3 2 quarts oil
+2 -12.8 degrees -
+0 0 - -
+3 10 LBS fertilizer
+0 0 - -
+-1 0 - -
+100ergs  %lf 0 0 rest [rgs]
+1e+z     %lf 0 0 rest [z]
+1.5e     %lf 0 0 rest []
+.        %lf 0 0 rest []
+-.e5     %lf 0 0 rest [e5]
++x       %lf 0 0 rest [x]
+2.5e-    %lf 0 0 rest []
+12       %lf 1 12 rest []
+7.e1x    %lf 1 70 rest [x]
+.5e1.    %lf 1 5 rest [.]
+1e5e5    %lf 1 100000 rest [e5]
+0x       %i  0 0 rest []
+0x       %x  0 0 rest []
+0xz      %i  0 0 rest [z]
+0xz      %x  0 0 rest [z]
+-0xg     %i  0 0 rest [g]
+-0xg     %x  0 0 rest [g]
+0x1g     %i  1 1 rest [g]
+0x1g     %x  1 1 rest [g]
++-5      %i  0 0 rest [-5]
++-5      %x  0 0 rest [-5]
+0        %i  1 0 rest []
+0        %x  1 0 rest []
+09       %i  1 0 rest [9]
+09       %x  1 9 rest []
+-        %i  0 0 rest []
+-        %x  0 0 rest []
+12-3     %i  1 12 rest [-3]
+12-3     %x  1 18 rest [-3]
+0
+0
+0
+0
+1
+0

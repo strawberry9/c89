@@ -1,0 +1,25 @@
+  0 PUSH 12
+  2 CALL 9
+  4 PRINT
+  5 PUSH 10
+  7 PUTC
+  8 HALT
+  9 DUP
+ 10 PUSH 2
+ 12 LT
+ 13 JZ 19
+ 15 POP
+ 16 PUSH 1
+ 18 RET
+ 19 DUP
+ 20 PUSH 1
+ 22 SUB
+ 23 CALL 9
+ 25 MUL
+ 26 RET
+479001600 
+depth 0 steps 123
+2 3 5 7 11 13 17 19 23 29 31 37 41 43 47 
+size 62 depth 0 steps 2056
+undefined label @nowhere
+-1

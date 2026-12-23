@@ -1,0 +1,38 @@
+(char)i = 120
+(unsigned char)i = 120
+(short)i = 22136
+(unsigned char)(char)-1 = 255
+(int)(char)(int)d = 44
+(unsigned char)(signed char)uc = 128
+(signed char)uc = -128
+(unsigned)(signed char)uc = 4294967168
+(unsigned long)(int)-1 = -1
+(unsigned long)(unsigned)-1 = 4294967295
+*((char *)v + 2) = 99
+((char *)v)[3] = 100
+*(char *)cc = 97
+((const unsigned char *)v)[1] = 98
+(char)i == 0x78 = 1
+!(char)0x100 = 1
+(char)0x100 || 0 = 0
+(unsigned char)-1 == 255 = 1
+-(char)5 = -5
+~(unsigned char)0 = -1
+(char)65 + (char)1 = 66
+sizeof((char)1) + 1 = 2
+(int)sizeof(char) = 1
+(float)1 / 3 == (float)(1.0 / 3) = 1
+(float)16777217 == 16777216.0f = 1
+(int)(float)16777217 = 16777216
+(double)(float)0.1 == 0.1 = 0
+(int)'a' = 97
+(char)1.9 = 1
+(int)-1.9 = -1
+(long)(void *)0 = 0
+calls = 3
+truncated before the test
+i = 256
+((int (*)(void))vp)() = 4
+calls = 5
+*(char *)l = 100
+(char *)l - buf = 3

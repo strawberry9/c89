@@ -1,0 +1,9 @@
+1128
+102
+x1= 11, x2= two
+strncmp("abc\0d", "abc", '\4') == 0: @
+hello
+hello, world!
+22
+0 5
+100 7

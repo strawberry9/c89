@@ -1,0 +1,12 @@
+age:2 belief:1 best:1 darkness:1 epoch:2 foolishness:1 incredulity:1 
+it:8 light:1 of:8 season:2 the:8 times:2 was:8 wisdom:1 worst:1 
+
+8 it
+8 of
+8 the
+8 was
+2 age
+2 epoch
+nodes 16 height 5 fresh 16 used 16 size 16
+chained 16
+0 3 6 9 22 25 28 41 44 47 63 66 69 82 85 88 
